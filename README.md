@@ -1,11 +1,36 @@
-# Decisor Ejecutivo
+<div align="center">
 
-Aplicación web progresiva (PWA) del Decisor Ejecutivo.
+<img src="icons/icon.svg" alt="Logotipo del Decisor Ejecutivo: dado con signos de interrogación y botón rojo" width="240" height="240">
 
-## Publicación
+# DECISOR EJECUTIVO
 
-Este repositorio está preparado para publicarse con GitHub Pages desde la rama `main`, carpeta raíz (`/`).
+**Deja una decisión en manos del azar.**
+
+[**Abrir la aplicación**](https://decisor-ejecutivo.isroot.in/) · [**Versión www**](https://www.decisor-ejecutivo.isroot.in/)
+
+</div>
+
+Aplicación web progresiva (**PWA**) inspirada en el clásico dispositivo de decisiones de RadioShack, con seis respuestas y una animación de selección.
+
+## Funcionalidades
+
+- Seis respuestas posibles, con una probabilidad teórica de **1/6 (16,67 %)** cada una.
+- Selector de tres métodos de azar: **Automático**, **Convencional** y **Criptográfico**.
+- Selección aleatoria **al terminar la animación**.
+- Diseño adaptable a celulares y computadores.
+- Instalación como PWA en navegadores compatibles.
+- Icono propio para pantalla de inicio y pestaña del navegador.
 
 ## Instalación
 
-Una vez publicada, puede abrirse desde el navegador y añadirse a la pantalla de inicio en dispositivos compatibles.
+Abre [decisor-ejecutivo.isroot.in](https://decisor-ejecutivo.isroot.in/) y utiliza la opción **Instalar aplicación** o **Añadir a pantalla de inicio** de tu navegador.
+
+## Publicación
+
+El sitio se publica mediante **GitHub Pages** desde la rama `main`, carpeta raíz (`/`).
+
+## Identidad visual
+
+El logotipo se conserva en `icons/icon.svg`. Las versiones PNG para la PWA y el favicon se generan automáticamente mediante `.github/workflows/icons.yml`.
+
+<div align="center"><sub>Decisor Ejecutivo · PWA</sub></div>
