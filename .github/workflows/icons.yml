@@ -34,5 +34,7 @@ jobs:
           git add icons/icon-32.png icons/icon-48.png icons/icon-180.png icons/icon-192.png icons/icon-512.png favicon.ico
           if ! git diff --cached --quiet; then
             git commit -m 'Generate favicon and PWA PNG icons'
-            git push
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
