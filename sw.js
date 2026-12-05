@@ -1,5 +1,5 @@
-const CACHE = "decisor-ejecutivo-v2";
-const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon.svg", "./icons/icon-32.png", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png", "./favicon.ico"];
+const CACHE = "decisor-ejecutivo-v3";
+const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icons/decisor-logo.webp", "./icons/icon-32.png", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png", "./favicon.ico"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
   self.skipWaiting();
