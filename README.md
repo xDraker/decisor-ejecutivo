@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icons/icon.svg" alt="Logotipo del Decisor Ejecutivo: dado con signos de interrogación y botón rojo" width="240" height="240">
+<img src="icons/decisor-logo.webp" alt="Logotipo del Decisor Ejecutivo: dado con signos de interrogación y botón rojo" width="240" height="240">
 
 # DECISOR EJECUTIVO
 
@@ -31,6 +31,6 @@ El sitio se publica mediante **GitHub Pages** desde la rama `main`, carpeta raí
 
 ## Identidad visual
 
-El logotipo se conserva en `icons/icon.svg`. Las versiones PNG para la PWA y el favicon se generan automáticamente mediante `.github/workflows/icons.yml`.
+El logotipo original se conserva en `icons/decisor-logo.webp`. Las versiones PNG para la PWA y el favicon se generan automáticamente mediante `.github/workflows/icons.yml`.
 
 <div align="center"><sub>Decisor Ejecutivo · PWA</sub></div>
