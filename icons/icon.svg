@@ -1,1 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="m" x2="1" y2="1"><stop stop-color="#d1ccc1"/><stop offset=".45" stop-color="#55575a"/><stop offset="1" stop-color="#111214"/></linearGradient></defs><rect width="512" height="512" rx="82" fill="#111214"/><rect x="28" y="28" width="456" height="456" rx="48" fill="url(#m)"/><rect x="55" y="55" width="402" height="402" rx="28" fill="#101113" stroke="#aaa69e" stroke-width="8"/><text x="256" y="133" fill="#f2f2f0" font-family="Arial,sans-serif" font-size="48" font-weight="bold" text-anchor="middle">DECISOR</text><text x="256" y="180" fill="#f2f2f0" font-family="Arial,sans-serif" font-size="29" text-anchor="middle">EJECUTIVO</text><g fill="#181a1d" stroke="#ff315f" stroke-width="7"><rect x="88" y="220" width="154" height="72" rx="18"/><rect x="270" y="220" width="154" height="72" rx="18"/><rect x="88" y="316" width="154" height="72" rx="18"/><rect x="270" y="316" width="154" height="72" rx="18"/></g><circle cx="256" cy="423" r="15" fill="#ff174f"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+<title id="t">Decisor Ejecutivo</title><desc id="d">Dado de decisiones, letrero metálico y botón rojo sobre fondo azul con anillo luminoso.</desc>
+<defs>
+<radialGradient id="bg" cx="50%" cy="47%" r="76%"><stop stop-color="#133560"/><stop offset=".63" stop-color="#07152c"/><stop offset="1" stop-color="#020916"/></radialGradient>
+<linearGradient id="silver" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".28" stop-color="#fff"/><stop offset=".56" stop-color="#c0d2e5"/><stop offset=".57" stop-color="#7895b6"/><stop offset="1" stop-color="#e9f1fa"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff995"/><stop offset=".28" stop-color="#ffdd23"/><stop offset="1" stop-color="#ff9300"/></linearGradient>
+<linearGradient id="sideL" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9fbff"/><stop offset=".52" stop-color="#bdcce4"/><stop offset="1" stop-color="#55799c"/></linearGradient>
+<linearGradient id="sideR" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9f3ff"/><stop offset=".5" stop-color="#a2c2df"/><stop offset="1" stop-color="#2c5a86"/></linearGradient>
+<radialGradient id="red" cx="50%" cy="20%" r="85%"><stop stop-color="#fff1ea"/><stop offset=".15" stop-color="#ff7062"/><stop offset=".46" stop-color="#ff162e"/><stop offset="1" stop-color="#790019"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="shadow" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000" flood-opacity=".75"/></filter>
+</defs>
+<rect x="3" y="3" width="506" height="506" rx="96" fill="url(#bg)"/>
+<circle cx="256" cy="256" r="225" fill="none" stroke="#01baff" stroke-width="15" opacity=".7" filter="url(#glow)"/>
+<circle cx="256" cy="256" r="225" fill="none" stroke="#36dcff" stroke-width="6"/>
+<circle cx="256" cy="256" r="215" fill="none" stroke="#0378d5" stroke-width="2" opacity=".9"/>
+<g fill="url(#gold)" filter="url(#shadow)">
+<path d="M113 126l32 44-9 7-42-35zM92 180l52 19-4 11-55-7zM97 239l51-14 3 11-49 25z"/>
+<path d="M399 126l-32 44 9 7 42-35zM420 180l-52 19 4 11 55-7zM415 239l-51-14-3 11 49 25z"/>
+</g>
+<g filter="url(#shadow)" stroke-linejoin="round" stroke="#e0ecff" stroke-width="3">
+<path d="M256 55 337 101 256 148 175 101Z" fill="url(#silver)"/>
+<path d="M175 101 256 148 256 250 175 203Z" fill="url(#sideL)"/>
+<path d="M337 101 256 148 256 250 337 203Z" fill="url(#sideR)"/>
+<path d="M175 101 256 148 337 101" fill="none" stroke="#fff" stroke-width="4"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900" text-anchor="middle" fill="#071930" stroke="#4c6481" stroke-width=".5">
+<text x="256" y="112" font-size="55" transform="rotate(0 256 92)">?</text>
+<text x="210" y="209" font-size="69">?</text>
+<text x="300" y="209" font-size="69">?</text>
+</g>
+<g font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" text-anchor="middle">
+<text x="256" y="345" font-size="71" letter-spacing="-3" stroke="#547ba1" stroke-width="2" fill="#f4f8ff" textLength="444" lengthAdjust="spacingAndGlyphs">DECISOR</text>
+</g>
+<path d="M79 359Q256 344 433 359L443 402Q256 416 69 402Z" fill="url(#gold)" stroke="#ff9a00" stroke-width="4" filter="url(#shadow)"/>
+<text x="256" y="393" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="48" text-anchor="middle" letter-spacing="-1.4" textLength="329" lengthAdjust="spacingAndGlyphs" fill="#07121c">EJECUTIVO</text>
+<ellipse cx="256" cy="464" rx="118" ry="40" fill="#05274c" stroke="#43baf8" stroke-width="4" filter="url(#shadow)"/>
+<path d="M177 449Q177 424 256 424Q335 424 335 449L335 463Q335 488 256 488Q177 488 177 463Z" fill="#830019" stroke="#f41a4c" stroke-width="3"/>
+<ellipse cx="256" cy="445" rx="80" ry="30" fill="url(#red)" stroke="#ff7a74" stroke-width="3"/>
+</svg>
