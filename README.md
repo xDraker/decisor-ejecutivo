@@ -6,6 +6,13 @@
 
 **Deja una decisión en manos del azar.**
 
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online-222222?style=flat-square&logo=github)](https://decisor-ejecutivo.isroot.in/)
+![PWA](https://img.shields.io/badge/PWA-Instalable-5A0FC8?style=flat-square&logo=pwa)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![HTTPS](https://img.shields.io/badge/HTTPS-TLS-238636?style=flat-square&logo=letsencrypt&logoColor=white)
+[![Último commit](https://img.shields.io/github/last-commit/xDraker/decisor-ejecutivo?style=flat-square&label=Último%20commit)](https://github.com/xDraker/decisor-ejecutivo/commits/main/)
+
 [**Abrir la aplicación**](https://decisor-ejecutivo.isroot.in/) · [**Versión www**](https://www.decisor-ejecutivo.isroot.in/)
 
 </div>
