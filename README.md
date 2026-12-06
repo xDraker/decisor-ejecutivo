@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icons/decisor-logo.webp" alt="Logotipo del Decisor Ejecutivo: dado con signos de interrogación y botón rojo" width="240" height="240">
+<img src="https://decisor-ejecutivo.isroot.in/icons/decisor-logo.webp" alt="Logotipo del Decisor Ejecutivo: dado con signos de interrogación y botón rojo" width="240" height="240">
 
 # DECISOR EJECUTIVO
 
